@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "approvedVideoDirectory": "oytput",
+  "account": "@overthinkerfa",
+  "language": "fa-IR",
+  "mode": "local-manual",
+  "platform": "Instagram Reels",
+  "benchmark": "002",
+  "visual": {
+    "engine": "explainer-video",
+    "revision": "47369c4ae24036b039a5edf14ee260b03a516355",
+    "style": "mindset-minimal-ink",
+    "background": "#313131",
+    "line": "#FFFEFA",
+    "accent": "#E1C9A6",
+    "muted": "#C2C2BF",
+    "texture": "fixed paper grain",
+    "recurringHost": false
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "audio": "AAC 48kHz",
+    "cuts": "follow final narration"
+  },
+  "typography": {
+    "font": "Peyda",
+    "canvas": [
+      540,
+      960
+    ],
+    "scale": 2,
+    "subtitle": {
+      "weights": [
+        700,
+        800
+      ],
+      "sizes": [
+        39,
+        44
+      ],
+      "maxWidth": 410,
+      "baselines": [
+        641,
+        701
+      ],
+      "singleBaseline": 671,
+      "comma": false,
+      "maxLines": 2
+    },
+    "handle": {
+      "weight": 500,
+      "size": 18,
+      "baseline": 807
+    },
+    "cover": {
+      "weight": 900,
+      "size": 53,
+      "baselines": [
+        257,
+        323
+      ],
+      "maxWidths": [
+        348,
+        341
+      ],
+      "underline": false,
+      "handleBaseline": 827,
+      "frames": 6,
+      "separateApproval": true,
+      "template": "../template/scenes.js"
+    }
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "model": "eleven_v4",
+    "name": "Dávid - Deep, Natural and Amiable",
+    "id": "FkINb4v84xQZDEO0VPcl",
+    "direction": "[deep warm lower register, subdued and reflective, like a quiet personal realization, short natural pauses]",
+    "scriptApprovalBeforeEstimate": true
+  },
+  "mix": {
+    "priority": [
+      "voice",
+      "music",
+      "foley"
+    ],
+    "targetLUFS": -14,
+    "truePeakCeilingDBTP": -1,
+    "reference": "../tools/mix.py",
+    "music": {
+      "fixedForEveryEpisode": true,
+      "file": "../Hans-Zimmer-Time-128.mp3",
+      "sha256": "b5f902b49daa5de1484281177825dd69b3818c683f3a65e2968a25455456e95d",
+      "sourceStartSec": 3.86,
+      "timelineOrigin": "first narration frame after cover",
+      "sync": "Align crescendo with discovery and piano with emotional turn. Adapt internal cues to speech, preserve music across pauses.",
+      "baseGainDb": -7.3,
+      "fadeInSec": 0.07,
+      "ducking": {
+        "mainDepthDb": 4.1,
+        "pianoDepthDb": 3.5,
+        "windowMs": 10,
+        "rmsThreshold": 0.021,
+        "attackCoefficient": 0.34,
+        "releaseCoefficient": 0.034,
+        "lookaheadMs": 36
+      },
+      "sourceLevelRamp": {
+        "startSec": 15.15,
+        "durationSec": 0.95,
+        "gainDb": -2.8
+      },
+      "pianoSourceStartSec": 171.5,
+      "equalPowerCrossfadeSec": 4.3,
+      "pianoFadeOutSec": 2.45,
+      "referenceMasterGainDb": 6.7,
+      "extraNoMusicExport": true
+    }
+  },
+  "coverBeforeVideo": true,
+  "autoPublish": false
+}
