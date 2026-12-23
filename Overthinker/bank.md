@@ -1,8 +1,19 @@
-# بانک Overthinker | ۲۳۴ سوژه
+# بانک Overthinker | ۲۴۴ سوژه
 
 ## واقعیه؟! · بررسی منبع و دامنهٔ ادعا قبل از ضبط
 
 [بانک اتفاق‌های عجیب و مستند](real-weird.md)
+
+- [ ] OT-235 · مردی که پالتوشو با سنجاق قفلی می‌بست، چطور شش میلیون دلار ارث برای شهرش گذاشت؟ — رونالد رید سال‌ها توی پمپ‌بنزین و بعد به‌عنوان نظافتچی کار کرد. بعد از مرگش معلوم شد از راه سرمایه‌گذاری چه ثروتی جمع کرده. https://www.theguardian.com/world/2015/feb/04/unbelievably-frugal-local-donates-6m-vermont-town-after-death
+- [ ] OT-236 · گروهی که تونست برای طرفدارهای خیالی تور واقعی برگزار کنه — گروه آمریکایی تِرِتین با طرفدارهای ساختگی سالن‌های اروپا رو قانع کرد براش کنسرت بذارن. شب اجرا صندلی‌ها خالی موندن. https://www.theguardian.com/music/2018/nov/12/threatin-band-fake-fanbase-tour
+- [ ] OT-237 · چرا وقتی مونالیزا رو دزدیدن، خودِ لوور اولش دنبال دزد نگشت؟ — وقتی جای تابلو رو خالی دیدن اول فکر کردن برای عکاسی بردنش. https://www.smithsonianmag.com/arts-culture/andrew-lloyd-webber-says-hes-writing-a-new-musical-about-the-time-the-mona-lisa-vanished-without-a-trace-in-1911-180988559/
+- [ ] OT-238 · صاحب پمپ‌بنزینی که با اشتباه بانک میلیونر شد و از کشور رفت — یه صاحب پمپ‌بنزین توی نیوزیلند قبل از اینکه بانک متوجه اشتباهش بشه میلیون‌ها دلار جابه‌جا کرد و از کشور رفت. https://www.theguardian.com/world/2012/jun/12/new-zealand-accidental-millionaire
+- [ ] OT-239 · یه بلیت بسکتبال با کارت اعتباری چقدر بیشتر می‌ارزه؟ — توی یه مزایدهٔ آزمایشی، پیشنهادهای گروه کارت اعتباری به‌طور میانگین بیش از دو برابر گروه نقدی بود. https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending/
+- [ ] OT-240 · شهری که اسمشو برای یک سال به یه سایت اجاره داد — شهر هَف‌وِی در آمریکا در ازای پول پذیرفت برای یک سال با اسم تجاری Half.com معرفی بشه. https://www.theguardian.com/cities/2015/jan/07/when-cities-change-their-names-to-stupid-things-for-stupid-reasons
+- [ ] OT-241 · چند نفر واقعاً یادشونه دیروز چی پوشیده بودی؟ — توی یه آزمایش آدم‌ها فکر می‌کردن تعداد خیلی بیشتری از حاضرها طرح خجالت‌آور روی تیشرتشون رو دیده‌ن. https://oyc.yale.edu/psychology/psyc-110/lecture-16
+- [ ] OT-242 · کارمند بیمارستانی که متهم شد ۱۵ سال سر کار نرفته و حقوق گرفته — طبق گزارش پلیس ایتالیا، در این مدت حدود ۵۳۸ هزار یورو به حسابش رفته بود. موضوع اتهام است. https://www.theguardian.com/world/2021/apr/21/italian-king-of-absentees-allegedly-skipped-work-for-15-years
+- [ ] OT-243 · توی قطار با بغل‌دستی‌ت حرف بزنی بیشتر خوش می‌گذره یا ساکت بمونی؟ — مسافرها فکر می‌کردن توی سکوت بیشتر خوش می‌گذره، ولی اونایی که با غریبه‌ها حرف زدن تجربهٔ بهتری گزارش کردن. https://www.chicagobooth.edu/research/roman/stories/think-better-with-nicholas-epley-2026
+- [ ] OT-244 · از کجا انقدر مطمئنی توی اولین برخورد ازت خوشش نیومده؟ — توی چند مطالعه، آدما بعد از گفت‌وگو با یه غریبه معمولاً کمتر از واقعیت حدس زدن که طرف چقدر ازشون خوشش اومده. https://news.yale.edu/2018/09/04/first-meeting-people-you-more-you-think
 
 - [ ] OT-230 · مردی که بعد از طلاق زندگی‌ش رو توی eBay به حراج گذاشت — خونه، معرفی به دوست‌ها و دو هفته کار آزمایشی در محل کارش جزو پیشنهاد بود. https://www.theguardian.com/world/2008/jun/30/australia.ebay
 - [ ] OT-231 · برای مصاحبهٔ استخدامی رفت بی‌بی‌سی، مهمون پخش زنده شد — گای گوما رو اشتباهی جای کارشناس فناوری جلوی دوربین نشوندن. https://www.theguardian.com/media/2023/aug/27/man-in-viral-2006-bbc-interview-mixup-says-he-will-sue-for-royalties
