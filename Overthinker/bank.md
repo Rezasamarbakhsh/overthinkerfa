@@ -1,8 +1,14 @@
-# بانک Overthinker | ۲۲۹ سوژه
+# بانک Overthinker | ۲۳۴ سوژه
 
 ## واقعیه؟! · بررسی منبع و دامنهٔ ادعا قبل از ضبط
 
 [بانک اتفاق‌های عجیب و مستند](real-weird.md)
+
+- [ ] OT-230 · مردی که بعد از طلاق زندگی‌ش رو توی eBay به حراج گذاشت — خونه، معرفی به دوست‌ها و دو هفته کار آزمایشی در محل کارش جزو پیشنهاد بود. https://www.theguardian.com/world/2008/jun/30/australia.ebay
+- [ ] OT-231 · برای مصاحبهٔ استخدامی رفت بی‌بی‌سی، مهمون پخش زنده شد — گای گوما رو اشتباهی جای کارشناس فناوری جلوی دوربین نشوندن. https://www.theguardian.com/media/2023/aug/27/man-in-viral-2006-bbc-interview-mixup-says-he-will-sue-for-royalties
+- [ ] OT-232 · مردی که برج ایفل رو به قیمت آهن‌قراضه فروخت — ویکتور لوستیگ خودش رو مقام دولتی جا زد و از خریدار پول گرفت. https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/
+- [ ] OT-233 · مردی که از پپسی یه جت جنگنده طلب داشت — جان لئونارد شوخی تبلیغاتی هفت میلیون امتیازی رو جدی گرفت و کار به دادگاه کشید. https://www.theguardian.com/tv-and-radio/2022/nov/18/pepsi-wheres-my-jet-review-the-oddly-dull-tale-of-a-man-who-sued-a-soft-drink-for-a-weaponised-plane
+- [ ] OT-234 · ویولن قدیمی گرون‌تره، ولی خوش‌صداتر هم هست؟ — شنونده‌های دو آزمایش بدون دیدن سازها در مجموع ویولن‌های نو رو ترجیح دادن. https://pubmed.ncbi.nlm.nih.gov/28484030/
 
 - [ ] OT-225 · کی تونست از بساط بنکسی پنجاه درصد تخفیف بگیره؟ — چهار ساعت انتظار، دو تابلو با نصف قیمت، کشف امضا. ارزش اثر یا اعتبار محل فروش؟ https://www.cbsnews.com/news/banksy-sells-art-works-for-60-in-new-yorks-central-park/
 - [ ] OT-226 · چطور یه رستوران قبل از افتتاحش بیش از ۹۰۰ نفر توی صف داشت؟ — آدرس خانه، شوخی هم‌خانه‌ها، ثبت‌نام و یک شب شام واقعی. ثبت‌نام با رزرو تفاوت دارد. https://www.theguardian.com/us-news/2023/sep/26/mehrans-steak-house-new-york-opening
