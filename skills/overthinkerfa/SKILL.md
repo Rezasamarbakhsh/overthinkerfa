@@ -9,6 +9,8 @@ Locate the checkout by AGENTS.md and Overthinker/profile.json. Use paths relativ
 
 ## Resume
 
+For editorial work, first load skills/overthinkerfa-writer/SKILL.md from the checkout. For ideas or copy alone skip production setup. Apply its research and Persian read-aloud rules before script approval.
+
 1. Run python tools/check.py for production. Read Overthinker/*/episode.json. Match the requested topic and stage, then open the referenced script and assets. Never infer approval from file existence or recency. For a new episode run python tools/reel.py init NNN using the next unused three-digit number (013 onwards) and link its episode.json to an OT ID. Keep drafts versioned. Record stage, chosen filenames and explicit approvals after each handoff.
 2. Before pitching read Overthinker/bank.md, curiosity.md and ideas.csv under Overthinker. Filter final, cancelled and duplicate topics. Use the requested bank. For new ideas add an unused OT number and evidence note in bank.md, update count and maintain curiosity.md for that collection. Use the playbook and sources, avoid invented anecdotes in factual pieces. Separate research notes from narration.
 3. Pitch a clear hook, answer quickly, add a surprising detail or calculation and a natural Persian punchline. Use a CTA only if it earns its place. Save references, dates, sample and caveats. Show the full script. Stop for text approval.
