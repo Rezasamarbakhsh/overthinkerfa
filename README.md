@@ -1,5 +1,7 @@
 # Overthinkerfa
 
+بانک پیش‌فرض برای پیشنهاد آزاد [واقعیه؟!](Overthinker/real-weird.md) است. برای دریافت سوژه‌های تازه بگویید «ده اتفاق واقعی عجیب و بامزه از چند حوزه، بدون تکرار بانک‌ها، با یک خط توضیح و منبع برای هرکدام».
+
 ## ایده و نگارش فارسی
 
 [اسکیل نویسنده](skills/overthinkerfa-writer/SKILL.md) با [تحلیل رفرنس‌ها](skills/overthinkerfa-writer/references/research.md) و [کارگاه بازنویسی](skills/overthinkerfa-writer/references/workshop.md) همراه پروژه است. برای نصب مستقل کل پوشهٔ overthinkerfa-writer را همراه references به محیط مهارت‌ها معرفی کنید. برای دسترسی به بانک‌ها، ریشهٔ مخزن را در اختیار ایجنت بگذارید. مرحلهٔ نگارش به نصب موتور یا حساب صدا نیاز ندارد.
